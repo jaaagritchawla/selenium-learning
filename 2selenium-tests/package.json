@@ -1,0 +1,19 @@
+{
+  "name": "2selenium-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --reporter mochawesome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^6.2.0",
+    "chromedriver": "^140.0.4",
+    "mocha": "^11.7.3",
+    "mochawesome": "^7.1.4",
+    "selenium-webdriver": "^4.35.0"
+  }
+}
